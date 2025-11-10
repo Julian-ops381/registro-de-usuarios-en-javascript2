@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1762730761947,
+    "nombre": "adsff",
+    "username": "adsasdg",
+    "correo": "jahsdj@mail.com",
+    "passwordHash": "$2b$10$YNwajwwrqieBz34HwAEmK.I6q.PRKxPr/VblYy6pKBfyJkoR4UXE6",
+    "creadoEn": "2025-11-09T23:26:01.947Z"
+  },
+  {
+    "id": 1762730845198,
+    "nombre": "julian",
+    "username": "aoksnk",
+    "correo": "herrerajulianandres83@gmail.com",
+    "passwordHash": "$2b$10$P.XQGesnabm6V6Mq5yoycOBrp/zEOwdVPKPf4PSc9xuffDmc8J38u",
+    "creadoEn": "2025-11-09T23:27:25.198Z"
+  }
+]
